@@ -2,7 +2,7 @@ import cv2
 import numpy as np
 import pygame
 
-VIDEO = "1000055648.mp4"   # अपना वीडियो फ़ाइल नाम यहाँ रखें
+VIDEO = "video_20261226_184822.mp4"   # अपना वीडियो फ़ाइल नाम यहाँ रखें
 COLS = 110
 FONT_SIZE = 11
 BG = (5, 7, 12)            # dark navy background
